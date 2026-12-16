@@ -1,6 +1,9 @@
 # Hi, I'm Bambang Herlambang 👋
 
-**Informatics Student** interested in **Backend & Web Services**, **Software Quality & Testing**, **Data & Web Mining**, and **Digital Image Processing**.
+**Informatics Student** interested in **Backend & Web Services**, **Software Quality & Testing**, **AI & Data Science**, and **Digital Image Processing**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bambangh/)
+[![Email](https://img.shields.io/badge/Email-bambangherlambangk%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bambangherlambangk@gmail.com)
 
 ---
 
