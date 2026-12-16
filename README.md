@@ -113,5 +113,8 @@ I'm an Informatics Engineering student at **Universitas Katolik Widya Mandala Su
 
 I'm open to **IT Engineering, AI, Data Science, Cybersecurity, and Web & Software internships** as well as project collaborations. Feel free to reach out:
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-bambang--herlambang.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://bambang-herlambang.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fbambangh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bambangh/)
 [![Email](https://img.shields.io/badge/Email-bambangherlambangk%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bambangherlambangk@gmail.com)
+
+More about me and my work: **[bambang-herlambang.vercel.app](https://bambang-herlambang.vercel.app)** 🚀
