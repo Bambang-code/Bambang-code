@@ -1,8 +1,8 @@
 # Hi, I'm Bambang Herlambang 👋
 
-📍 **Surabaya, Indonesia** | **Informatics Engineering Student** | **Software, Web, AI & Data Science**
+📍 **Surabaya, Indonesia** | **IT Engineer** | **AI • Data Science • Cybersecurity • Web & Software**
 
-I build backend web services, full-stack applications, and automated testing suites — and work on applied machine learning, web mining, and digital image processing projects alongside them.
+I'm an Informatics Engineering student building backend web services, full-stack applications, security-conscious systems, and automated testing suites — alongside applied AI, data science, and computer vision projects.
 
 ---
 
@@ -86,7 +86,7 @@ I'm an Informatics Engineering student at **Universitas Katolik Widya Mandala Su
 
 ## Focus Areas
 
-- **Backend & Web Services**: Designing contract-first REST/GraphQL APIs, API gateways, and containerized microservices.
+- **Backend, Web Services & Security**: Designing contract-first REST/GraphQL APIs, API gateways, microservices, and reviewing application/API security (OAuth2, auth gateways, security audits).
 - **AI & Data Science Pipelines**: Preparing datasets, engineering semantic and temporal features, and evaluating ML/NLP models without data leakage.
 - **Quality Assurance & CI/CD**: Writing automated unit, white-box, API, and k6 performance tests wired into continuous integration.
 - **Computer Vision & Image Processing**: Implementing spatial/frequency filtering, color transformations, and GLCM texture analysis.
@@ -111,7 +111,7 @@ I'm an Informatics Engineering student at **Universitas Katolik Widya Mandala Su
 
 ## 📫 Let's Connect
 
-I'm open to **Software Engineering, Web, QA, and AI/Data Science internships** as well as project collaborations. Feel free to reach out:
+I'm open to **IT Engineering, AI, Data Science, Cybersecurity, and Web & Software internships** as well as project collaborations. Feel free to reach out:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fbambangh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bambangh/)
 [![Email](https://img.shields.io/badge/Email-bambangherlambangk%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bambangherlambangk@gmail.com)
