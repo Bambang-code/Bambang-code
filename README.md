@@ -30,6 +30,7 @@ I'm an Informatics Engineering student at **Universitas Katolik Widya Mandala Su
 
 ### AI, Data Science & Computer Vision
 - **Indonesian News Topic Growth Forecasting (Research Project)**: A Python ML pipeline combining web scraping, semantic embeddings, topic modeling, and temporal velocity features with leakage-audited temporal cross-validation to forecast emerging Indonesian news topics.
+- **[Diabetes 130-US Hospitals Readmission Classification](https://github.com/bambangh31/data-mining-classification-kelompok-1)**: A data mining & ML classification pipeline on 101,766 hospital encounters (71,518 patients, 50 features) from UCI to predict `<30`-day hospital readmission, featuring preprocessing, class-imbalance handling (ROS), multi-model benchmarking, automated tests, and an IMRAD research article.
 - **[Web Mining — Aspect-Based Sentiment Analysis (ABSA)](https://github.com/bambangh31/web-mining-absa-kelompok-2)**: An NLP and web-mining project extracting aspect-level sentiment from Indonesian review data, supported by multi-source scraping and text-preprocessing notebooks.
 - **[Digital Image Processing Pipeline](https://github.com/Bambang-code/uts-pcd-kelompok-9)**: Python computer vision experiments covering RGB/HSI intensity transformations, spatial and frequency-domain filtering, morphology, edge detection, and GLCM texture feature extraction.
 - **Superstore Sales EDA & Classification**: End-to-end data preprocessing, exploratory analysis, clustering, and classification workflows built in Python and Jupyter.
