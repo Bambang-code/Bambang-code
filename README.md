@@ -119,3 +119,5 @@ I'm open to **IT Engineering, AI, Data Science, Cybersecurity, and Web & Softwar
 [![Email](https://img.shields.io/badge/Email-bambangherlambangk%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bambangherlambangk@gmail.com)
 
 More about me and my work: **[bambang-herlambang.vercel.app](https://bambang-herlambang.vercel.app)** 🚀
+
+Other GitHub accounts (academic & team projects): **[@bambangh31](https://github.com/bambangh31)** · **[@academicbambang](https://github.com/academicbambang)**
